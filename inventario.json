@@ -1,0 +1,1960 @@
+{
+  "version": "0.1",
+  "estado": "preparacion_pruebas",
+  "cartas": [
+    {
+      "id": "misiones:M01",
+      "codigo": "M01",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M01.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M02",
+      "codigo": "M02",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M02.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M03",
+      "codigo": "M03",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M03.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M04",
+      "codigo": "M04",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M04.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M05",
+      "codigo": "M05",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M05.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M06",
+      "codigo": "M06",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M06.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M07",
+      "codigo": "M07",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M07.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M08",
+      "codigo": "M08",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M08.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M09",
+      "codigo": "M09",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M09.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M10",
+      "codigo": "M10",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M10.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M11",
+      "codigo": "M11",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M11.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M12",
+      "codigo": "M12",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M12.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M13",
+      "codigo": "M13",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M13.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M14",
+      "codigo": "M14",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M14.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M15",
+      "codigo": "M15",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M15.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M16",
+      "codigo": "M16",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M16.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M17",
+      "codigo": "M17",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M17.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M18",
+      "codigo": "M18",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M18.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 2,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "misiones:M19",
+      "codigo": "M19",
+      "categoria": "misiones",
+      "imagen": "assets/cartas/misiones/M19.webp",
+      "origen": "Misiones (19).pdf",
+      "pagina": 3,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A01",
+      "codigo": "A01",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A01.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A02",
+      "codigo": "A02",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A02.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A03",
+      "codigo": "A03",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A03.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A04",
+      "codigo": "A04",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A04.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A05",
+      "codigo": "A05",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A05.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A06",
+      "codigo": "A06",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A06.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A07",
+      "codigo": "A07",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A07.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A08",
+      "codigo": "A08",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A08.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A09",
+      "codigo": "A09",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A09.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A10",
+      "codigo": "A10",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A10.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A11",
+      "codigo": "A11",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A11.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 2,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A12",
+      "codigo": "A12",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A12.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 2,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "amenazas:A13",
+      "codigo": "A13",
+      "categoria": "amenazas",
+      "imagen": "assets/cartas/amenazas/A13.webp",
+      "origen": "Amenazas (13).pdf",
+      "pagina": 2,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM01",
+      "codigo": "EM01",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM01.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM02",
+      "codigo": "EM02",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM02.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM03",
+      "codigo": "EM03",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM03.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM04",
+      "codigo": "EM04",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM04.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM05",
+      "codigo": "EM05",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM05.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM06",
+      "codigo": "EM06",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM06.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM07",
+      "codigo": "EM07",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM07.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM08",
+      "codigo": "EM08",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM08.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM09",
+      "codigo": "EM09",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM09.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "emblematicos:EM10",
+      "codigo": "EM10",
+      "categoria": "emblematicos",
+      "imagen": "assets/cartas/emblematicos/EM10.webp",
+      "origen": "Edificios emblemáticos(12).pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P01",
+      "codigo": "P01",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P01.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P02",
+      "codigo": "P02",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P02.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P03",
+      "codigo": "P03",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P03.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P04",
+      "codigo": "P04",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P04.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P05",
+      "codigo": "P05",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P05.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P06",
+      "codigo": "P06",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P06.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P07",
+      "codigo": "P07",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P07.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P08",
+      "codigo": "P08",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P08.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P09",
+      "codigo": "P09",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P09.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P10",
+      "codigo": "P10",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P10.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P11",
+      "codigo": "P11",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P11.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P12",
+      "codigo": "P12",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P12.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P13",
+      "codigo": "P13",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P13.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P14",
+      "codigo": "P14",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P14.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P15",
+      "codigo": "P15",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P15.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P16",
+      "codigo": "P16",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P16.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P17",
+      "codigo": "P17",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P17.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P18",
+      "codigo": "P18",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P18.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 2,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P19",
+      "codigo": "P19",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P19.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 3,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P20",
+      "codigo": "P20",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P20.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 3,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P21",
+      "codigo": "P21",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P21.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 3,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "personajes:P22",
+      "codigo": "P22",
+      "categoria": "personajes",
+      "imagen": "assets/cartas/personajes/P22.webp",
+      "origen": "Personajes históricos (22).pdf",
+      "pagina": 3,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD01",
+      "codigo": "PD01",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD01.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD02",
+      "codigo": "PD02",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD02.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD03",
+      "codigo": "PD03",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD03.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD04",
+      "codigo": "PD04",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD04.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD05",
+      "codigo": "PD05",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD05.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD06",
+      "codigo": "PD06",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD06.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD07",
+      "codigo": "PD07",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD07.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD08",
+      "codigo": "PD08",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD08.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD09",
+      "codigo": "PD09",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD09.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD10",
+      "codigo": "PD10",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD10.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD11",
+      "codigo": "PD11",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD11.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 2,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "puertos:PD12",
+      "codigo": "PD12",
+      "categoria": "puertos",
+      "imagen": "assets/cartas/puertos/PD12.webp",
+      "origen": "Puertos (12).pdf",
+      "pagina": 2,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E01",
+      "codigo": "E01",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E01.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E02",
+      "codigo": "E02",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E02.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E03",
+      "codigo": "E03",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E03.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E04",
+      "codigo": "E04",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E04.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E05",
+      "codigo": "E05",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E05.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E06",
+      "codigo": "E06",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E06.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E07",
+      "codigo": "E07",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E07.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E08",
+      "codigo": "E08",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E08.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E09",
+      "codigo": "E09",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E09.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E10",
+      "codigo": "E10",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E10.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E11",
+      "codigo": "E11",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E11.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 2,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:E12",
+      "codigo": "E12",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/E12.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 2,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:EH01",
+      "codigo": "EH01",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/EH01.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 2,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:EH02",
+      "codigo": "EH02",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/EH02.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 2,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "eventos:EH03",
+      "codigo": "EH03",
+      "categoria": "eventos",
+      "imagen": "assets/cartas/eventos/EH03.webp",
+      "origen": "Eventos (15).pdf",
+      "pagina": 2,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "ayudas:AC01",
+      "codigo": "AC01",
+      "categoria": "ayudas",
+      "imagen": "assets/cartas/ayudas/AC01.webp",
+      "origen": "Ayudas coyunturales (8).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "ayudas:AC02",
+      "codigo": "AC02",
+      "categoria": "ayudas",
+      "imagen": "assets/cartas/ayudas/AC02.webp",
+      "origen": "Ayudas coyunturales (8).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "ayudas:AC03",
+      "codigo": "AC03",
+      "categoria": "ayudas",
+      "imagen": "assets/cartas/ayudas/AC03.webp",
+      "origen": "Ayudas coyunturales (8).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "ayudas:AC04",
+      "codigo": "AC04",
+      "categoria": "ayudas",
+      "imagen": "assets/cartas/ayudas/AC04.webp",
+      "origen": "Ayudas coyunturales (8).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "ayudas:AC05",
+      "codigo": "AC05",
+      "categoria": "ayudas",
+      "imagen": "assets/cartas/ayudas/AC05.webp",
+      "origen": "Ayudas coyunturales (8).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "ayudas:AC06",
+      "codigo": "AC06",
+      "categoria": "ayudas",
+      "imagen": "assets/cartas/ayudas/AC06.webp",
+      "origen": "Ayudas coyunturales (8).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "ayudas:L01",
+      "codigo": "L01",
+      "categoria": "ayudas",
+      "imagen": "assets/cartas/ayudas/L01.webp",
+      "origen": "Ayudas coyunturales (8).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "ayudas:L02",
+      "codigo": "L02",
+      "categoria": "ayudas",
+      "imagen": "assets/cartas/ayudas/L02.webp",
+      "origen": "Ayudas coyunturales (8).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H01",
+      "codigo": "H01",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H01.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H02",
+      "codigo": "H02",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H02.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H03",
+      "codigo": "H03",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H03.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H04",
+      "codigo": "H04",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H04.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H05",
+      "codigo": "H05",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H05.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H06",
+      "codigo": "H06",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H06.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H07",
+      "codigo": "H07",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H07.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H08",
+      "codigo": "H08",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H08.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H09",
+      "codigo": "H09",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H09.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H10",
+      "codigo": "H10",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H10.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H11",
+      "codigo": "H11",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H11.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 2,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:H12",
+      "codigo": "H12",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/H12.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 2,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:HE01",
+      "codigo": "HE01",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/HE01.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 2,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "hallazgos:HE02",
+      "codigo": "HE02",
+      "categoria": "hallazgos",
+      "imagen": "assets/cartas/hallazgos/HE02.webp",
+      "origen": "Hallazgos (14).pdf",
+      "pagina": 2,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J01",
+      "codigo": "J01",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J01.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J02",
+      "codigo": "J02",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J02.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J03",
+      "codigo": "J03",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J03.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J04",
+      "codigo": "J04",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J04.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J05",
+      "codigo": "J05",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J05.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J06",
+      "codigo": "J06",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J06.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J07",
+      "codigo": "J07",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J07.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J08",
+      "codigo": "J08",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J08.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J09",
+      "codigo": "J09",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J09.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:J10",
+      "codigo": "J10",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/J10.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES01",
+      "codigo": "ES01",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES01.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES02",
+      "codigo": "ES02",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES02.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES03",
+      "codigo": "ES03",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES03.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES04",
+      "codigo": "ES04",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES04.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES05",
+      "codigo": "ES05",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES05.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES06",
+      "codigo": "ES06",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES06.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES07",
+      "codigo": "ES07",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES07.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES08",
+      "codigo": "ES08",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES08.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 2,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES09",
+      "codigo": "ES09",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES09.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES10",
+      "codigo": "ES10",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES10.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES11",
+      "codigo": "ES11",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES11.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:ES12",
+      "codigo": "ES12",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/ES12.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE01",
+      "codigo": "PE01",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE01.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE02",
+      "codigo": "PE02",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE02.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE03",
+      "codigo": "PE03",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE03.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE04",
+      "codigo": "PE04",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE04.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE05",
+      "codigo": "PE05",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE05.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 3,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE06",
+      "codigo": "PE06",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE06.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 4,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE07",
+      "codigo": "PE07",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE07.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 4,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE08",
+      "codigo": "PE08",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE08.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 4,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE09",
+      "codigo": "PE09",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE09.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 4,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE10",
+      "codigo": "PE10",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE10.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 4,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "trabajadores:PE11",
+      "codigo": "PE11",
+      "categoria": "trabajadores",
+      "imagen": "assets/cartas/trabajadores/PE11.webp",
+      "origen": "Trabajadores (33).pdf",
+      "pagina": 4,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P01",
+      "codigo": "J1_P01",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P01.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P02",
+      "codigo": "J1_P02",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P02.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P03",
+      "codigo": "J1_P03",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P03.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P04",
+      "codigo": "J1_P04",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P04.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P05",
+      "codigo": "J1_P05",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P05.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P06",
+      "codigo": "J1_P06",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P06.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P07",
+      "codigo": "J1_P07",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P07.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P08",
+      "codigo": "J1_P08",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P08.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P09",
+      "codigo": "J1_P09",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P09.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 1,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P10",
+      "codigo": "J1_P10",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P10.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 2,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P11",
+      "codigo": "J1_P11",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P11.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 2,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J1_P12",
+      "codigo": "J1_P12",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J1_P12.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 2,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P01",
+      "codigo": "J2_P01",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P01.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P02",
+      "codigo": "J2_P02",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P02.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P03",
+      "codigo": "J2_P03",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P03.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P04",
+      "codigo": "J2_P04",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P04.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P05",
+      "codigo": "J2_P05",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P05.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P06",
+      "codigo": "J2_P06",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P06.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P07",
+      "codigo": "J2_P07",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P07.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P08",
+      "codigo": "J2_P08",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P08.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P09",
+      "codigo": "J2_P09",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P09.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 3,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P10",
+      "codigo": "J2_P10",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P10.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 4,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P11",
+      "codigo": "J2_P11",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P11.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 4,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J2_P12",
+      "codigo": "J2_P12",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J2_P12.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 4,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P01",
+      "codigo": "J3_P01",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P01.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P02",
+      "codigo": "J3_P02",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P02.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P03",
+      "codigo": "J3_P03",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P03.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P04",
+      "codigo": "J3_P04",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P04.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P05",
+      "codigo": "J3_P05",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P05.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P06",
+      "codigo": "J3_P06",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P06.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P07",
+      "codigo": "J3_P07",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P07.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P08",
+      "codigo": "J3_P08",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P08.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P09",
+      "codigo": "J3_P09",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P09.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 5,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P10",
+      "codigo": "J3_P10",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P10.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 6,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P11",
+      "codigo": "J3_P11",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P11.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 6,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J3_P12",
+      "codigo": "J3_P12",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J3_P12.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 6,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P01",
+      "codigo": "J4_P01",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P01.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P02",
+      "codigo": "J4_P02",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P02.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P03",
+      "codigo": "J4_P03",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P03.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P04",
+      "codigo": "J4_P04",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P04.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 4,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P05",
+      "codigo": "J4_P05",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P05.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 5,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P06",
+      "codigo": "J4_P06",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P06.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 6,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P07",
+      "codigo": "J4_P07",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P07.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 7,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P08",
+      "codigo": "J4_P08",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P08.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 8,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P09",
+      "codigo": "J4_P09",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P09.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 7,
+      "posicion": 9,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P10",
+      "codigo": "J4_P10",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P10.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 8,
+      "posicion": 1,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P11",
+      "codigo": "J4_P11",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P11.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 8,
+      "posicion": 2,
+      "reglas": "pendiente_validacion"
+    },
+    {
+      "id": "objetivos:J4_P12",
+      "codigo": "J4_P12",
+      "categoria": "objetivos",
+      "imagen": "assets/cartas/objetivos/J4_P12.webp",
+      "origen": "Puntuación final.pdf",
+      "pagina": 8,
+      "posicion": 3,
+      "reglas": "pendiente_validacion"
+    }
+  ],
+  "reversos": [
+    "assets/reversos/general.webp",
+    "assets/reversos/trabajadores.webp",
+    "assets/reversos/objetivos_J1.webp",
+    "assets/reversos/objetivos_J2.webp",
+    "assets/reversos/objetivos_J3.webp",
+    "assets/reversos/objetivos_J4.webp"
+  ],
+  "hojas": [
+    "assets/hoja_1.webp",
+    "assets/hoja_2.webp",
+    "assets/hoja_3.webp"
+  ],
+  "tablero": "assets/tablero_central.webp"
+}

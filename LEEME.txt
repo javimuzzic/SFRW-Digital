@@ -1,0 +1,28 @@
+SEPTEM FRATRES: SABTA — ROLL & WRITE DIGITAL | V0.1
+Entrega de preparación de partida y prueba de dados (no es partida completa).
+
+ABRIR: extrae todo el ZIP y abre index.html en un navegador de ordenador. Mantén juntos los archivos y carpetas. También se puede publicar como web estática en GitHub Pages.
+
+NOVEDADES: bienvenida, nueva partida con nombre e identificador, continuar partida, guardado local, laboratorio inicial con registro JSON, fuente productiva inicial, recurso adicional, carretera inicial gratuita, 42 nodos, 66 conexiones transcritas visualmente, asociación aleatoria de 6 acciones y 4 materiales + 2 espacios vacíos, tablero central con losetas superpuestas, 6 dados animados seleccionables, pool de 2 trabajadores (SOL-001), oferta inicial de 3 cartas y separación de misiones y amenazas. La siembra reserva 9 cartas sin puertos antes de mezclar los puertos con el resto. El mercado mantiene precio inicial 2. Se conservan las 194 cartas, 6 reversos, 3 hojas, tablero y documentos de consulta de V0.0.2.
+
+ALCANCE: no ejecuta contratación, primas, personajes, eventos, hallazgos, amenazas ni objetivos personales. La primera tirada es de prueba, sin ejecutar oportunidades, Muralla ni acciones. No permite avanzar de ronda. Las hojas 2 y 3 son consultables, no interactivas todavía. Deshacer funciona durante la preparación territorial; la tirada ya realizada se conserva y no se puede repetir mediante Deshacer. El laboratorio es un registro inicial, no el módulo completo. El reglamento 2.1 sigue fuera del paquete público. La composición exacta del mazo inicial y efectos quedan pendientes de auditoría. Se ha transcrito la topología de la imagen a mano: mapa_revision.jpg permite revisar las 66 conexiones; no se ha verificado con el diseñador. No se declaran validadas las coordenadas ni conexiones.
+
+VALIDACIÓN AUTOMATIZADA: 100 iteraciones del motor y caso de fuente adyacente; inventario de archivos y sintaxis JS correctos. Navegador de pruebas bloquea tanto file:// como localhost, por lo que la interfaz, el guardado real en navegador, los paneles y la animación requieren validación manual. Ejecutar node pruebas/motor.test.js para repetir las pruebas.
+
+PRUEBAS MANUALES (anotar correcta/incorrecta):
+1. Nueva partida pide nombre; identificador se genera si se omite.
+2. Al iniciar, 1 Alimento, 1 Madera, 1 Piedra, 1 Sal, 0 Sabiduría, 2 Ceitiles, tracks 0, 5 espacios de Muralla habilitados.
+3. Solo las 14 fuentes iniciales están habilitadas; al elegir una, suma 1 recurso correspondiente.
+4. Solo se habilitan destinos adyacentes; carretera no cuesta recursos.
+5. Destino fuente establece presencia; destino vacío o emplazamiento solo acceso.
+6. Deshacer restituye fuente o carretera y recursos correctamente.
+7. Tablero central presenta seis losetas de acción y cuatro de recurso, con dos blancos.
+8. Mercado inicial: 2 Ceitiles cada manufactura.
+9. Trabajadores: exactamente 2 cartas visibles. Las imágenes se amplían al pulsar.
+10. Pool común: tres cartas; misiones y amenazas en sus zonas.
+11. Tras la preparación se puede tirar seis dados; comprobar animación, valores y selección.
+12. La tirada no se puede repetir y conserva resultados al recargar.
+13. Cambiar hojas, abrir/cerrar paneles, volver a bienvenida y continuar conservan partida.
+14. Exportar JSON y consultar registro del laboratorio.
+15. Verificar todas las conexiones en pruebas/mapa_revision.jpg contra hoja original.
+16. Consultar reglamento, guía y ayuda; comprobar acceso desde dispositivo.
