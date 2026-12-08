@@ -1,0 +1,7 @@
+const assert=require('node:assert/strict'),m=require('../motor.js'),I=require('../inventario.json');
+assert.equal(m.nodes.length,42);assert.equal(m.nodes.filter(n=>n.source).length,14);assert.equal(m.nodes.filter(n=>n.type==='vacio').length,14);assert.equal(new Set(m.edges.map(x=>x.join(','))).size,m.edges.length);
+for(let n of m.nodes)assert(m.edges.some(e=>e.includes(n.id)));
+for(let i=0;i<100;i++){let s=m.prepare('test','t',I.cartas);assert.equal(s.workers.length,2);assert.equal(s.pool.length,3);assert.equal(new Set(s.actions).size,6);assert.equal(s.resources.filter(x=>x===null).length,2);assert.equal(new Set(s.resources.filter(Boolean)).size,4);assert(!m.initialDeck(I.cartas).slice(0,9).some(id=>id.startsWith('puertos:')));assert(m.chooseSource(s,3));assert.equal(s.stock.alimento,2);assert(!m.chooseRoad(s,42));assert(m.chooseRoad(s,2));assert.equal(s.access[0],2);assert.equal(s.stock.ceitiles,2);let prev=m.undo(s);assert.equal(prev.phase,'road');assert(m.chooseRoad(prev,6));assert(m.roll(prev));assert.equal(prev.dice.length,6);assert(prev.dice.every(x=>x>=1&&x<=6));assert(!m.roll(prev));assert.equal(m.undo(prev),null)}
+// Fuente adyacente: se adquiere pero no entrega un segundo recurso de inicio.
+let s=m.prepare('Prueba','p',I.cartas);assert(m.chooseSource(s,15));assert(m.chooseRoad(s,16));assert.deepEqual(s.presence,[15,16]);assert.equal(s.stock.alimento,1);assert.equal(s.stock.sal,2);
+console.log('100 iteraciones y prueba de adquisición de fuente adyacente correctas.');

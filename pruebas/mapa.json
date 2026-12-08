@@ -1,0 +1,606 @@
+{
+  "nodos": [
+    {
+      "id": 1,
+      "x": 205,
+      "y": 185,
+      "type": "vacio",
+      "territory": "Benzú",
+      "source": false
+    },
+    {
+      "id": 2,
+      "x": 302,
+      "y": 210,
+      "type": "taller",
+      "territory": "Benzú",
+      "source": false
+    },
+    {
+      "id": 3,
+      "x": 409,
+      "y": 285,
+      "type": "alimento",
+      "territory": "Benzú",
+      "source": true
+    },
+    {
+      "id": 4,
+      "x": 225,
+      "y": 345,
+      "type": "vacio",
+      "territory": "Benzú",
+      "source": false
+    },
+    {
+      "id": 5,
+      "x": 315,
+      "y": 397,
+      "type": "madera",
+      "territory": "Benzú",
+      "source": true
+    },
+    {
+      "id": 6,
+      "x": 418,
+      "y": 362,
+      "type": "edificio",
+      "territory": "Benzú",
+      "source": false
+    },
+    {
+      "id": 7,
+      "x": 299,
+      "y": 455,
+      "type": "edificio",
+      "territory": "Puertas del Campo",
+      "source": false
+    },
+    {
+      "id": 8,
+      "x": 394,
+      "y": 415,
+      "type": "piedra",
+      "territory": "Puertas del Campo",
+      "source": true
+    },
+    {
+      "id": 9,
+      "x": 366,
+      "y": 535,
+      "type": "madera",
+      "territory": "Puertas del Campo",
+      "source": true
+    },
+    {
+      "id": 10,
+      "x": 556,
+      "y": 488,
+      "type": "fortificacion",
+      "territory": "Puertas del Campo",
+      "source": false
+    },
+    {
+      "id": 11,
+      "x": 510,
+      "y": 420,
+      "type": "vacio",
+      "territory": "Puertas del Campo",
+      "source": false
+    },
+    {
+      "id": 12,
+      "x": 514,
+      "y": 546,
+      "type": "vacio",
+      "territory": "Puertas del Campo",
+      "source": false
+    },
+    {
+      "id": 13,
+      "x": 650,
+      "y": 454,
+      "type": "vacio",
+      "territory": "Puerto",
+      "source": false
+    },
+    {
+      "id": 14,
+      "x": 731,
+      "y": 420,
+      "type": "puerto",
+      "territory": "Puerto",
+      "source": false
+    },
+    {
+      "id": 15,
+      "x": 826,
+      "y": 446,
+      "type": "sal",
+      "territory": "Puerto",
+      "source": true
+    },
+    {
+      "id": 16,
+      "x": 907,
+      "y": 480,
+      "type": "alimento",
+      "territory": "Puerto",
+      "source": true
+    },
+    {
+      "id": 17,
+      "x": 835,
+      "y": 535,
+      "type": "taller",
+      "territory": "Puerto",
+      "source": false
+    },
+    {
+      "id": 18,
+      "x": 716,
+      "y": 520,
+      "type": "vacio",
+      "territory": "Puerto",
+      "source": false
+    },
+    {
+      "id": 19,
+      "x": 539,
+      "y": 626,
+      "type": "vacio",
+      "territory": "La Ribera",
+      "source": false
+    },
+    {
+      "id": 20,
+      "x": 613,
+      "y": 590,
+      "type": "edificio",
+      "territory": "La Ribera",
+      "source": false
+    },
+    {
+      "id": 21,
+      "x": 703,
+      "y": 585,
+      "type": "alimento",
+      "territory": "La Ribera",
+      "source": true
+    },
+    {
+      "id": 22,
+      "x": 775,
+      "y": 619,
+      "type": "vacio",
+      "territory": "La Ribera",
+      "source": false
+    },
+    {
+      "id": 23,
+      "x": 748,
+      "y": 689,
+      "type": "puerto",
+      "territory": "La Ribera",
+      "source": false
+    },
+    {
+      "id": 24,
+      "x": 620,
+      "y": 700,
+      "type": "sal",
+      "territory": "La Ribera",
+      "source": true
+    },
+    {
+      "id": 25,
+      "x": 331,
+      "y": 605,
+      "type": "madera",
+      "territory": "Almadraba",
+      "source": true
+    },
+    {
+      "id": 26,
+      "x": 250,
+      "y": 650,
+      "type": "taller",
+      "territory": "Almadraba",
+      "source": false
+    },
+    {
+      "id": 27,
+      "x": 430,
+      "y": 619,
+      "type": "vacio",
+      "territory": "Almadraba",
+      "source": false
+    },
+    {
+      "id": 28,
+      "x": 510,
+      "y": 670,
+      "type": "vacio",
+      "territory": "Almadraba",
+      "source": false
+    },
+    {
+      "id": 29,
+      "x": 470,
+      "y": 752,
+      "type": "puerto",
+      "territory": "Almadraba",
+      "source": false
+    },
+    {
+      "id": 30,
+      "x": 326,
+      "y": 756,
+      "type": "alimento",
+      "territory": "Almadraba",
+      "source": true
+    },
+    {
+      "id": 31,
+      "x": 850,
+      "y": 580,
+      "type": "sabiduria",
+      "territory": "Centro",
+      "source": true
+    },
+    {
+      "id": 32,
+      "x": 916,
+      "y": 548,
+      "type": "cultura",
+      "territory": "Centro",
+      "source": false
+    },
+    {
+      "id": 33,
+      "x": 984,
+      "y": 555,
+      "type": "edificio",
+      "territory": "Centro",
+      "source": false
+    },
+    {
+      "id": 34,
+      "x": 1040,
+      "y": 611,
+      "type": "vacio",
+      "territory": "Centro",
+      "source": false
+    },
+    {
+      "id": 35,
+      "x": 1002,
+      "y": 666,
+      "type": "sal",
+      "territory": "Centro",
+      "source": true
+    },
+    {
+      "id": 36,
+      "x": 900,
+      "y": 655,
+      "type": "vacio",
+      "territory": "Centro",
+      "source": false
+    },
+    {
+      "id": 37,
+      "x": 1085,
+      "y": 245,
+      "type": "vacio",
+      "territory": "Monte Hacho",
+      "source": false
+    },
+    {
+      "id": 38,
+      "x": 1190,
+      "y": 205,
+      "type": "piedra",
+      "territory": "Monte Hacho",
+      "source": true
+    },
+    {
+      "id": 39,
+      "x": 1315,
+      "y": 243,
+      "type": "fortificacion",
+      "territory": "Monte Hacho",
+      "source": false
+    },
+    {
+      "id": 40,
+      "x": 1364,
+      "y": 335,
+      "type": "vacio",
+      "territory": "Monte Hacho",
+      "source": false
+    },
+    {
+      "id": 41,
+      "x": 1280,
+      "y": 431,
+      "type": "cultura",
+      "territory": "Monte Hacho",
+      "source": false
+    },
+    {
+      "id": 42,
+      "x": 1135,
+      "y": 392,
+      "type": "sabiduria",
+      "territory": "Monte Hacho",
+      "source": true
+    }
+  ],
+  "conexiones": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      9,
+      25
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      12,
+      19
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      17,
+      21
+    ],
+    [
+      17,
+      31
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      19,
+      24
+    ],
+    [
+      19,
+      27
+    ],
+    [
+      20,
+      21
+    ],
+    [
+      20,
+      23
+    ],
+    [
+      21,
+      22
+    ],
+    [
+      22,
+      23
+    ],
+    [
+      22,
+      31
+    ],
+    [
+      22,
+      36
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      24,
+      28
+    ],
+    [
+      25,
+      26
+    ],
+    [
+      25,
+      27
+    ],
+    [
+      25,
+      29
+    ],
+    [
+      26,
+      30
+    ],
+    [
+      27,
+      28
+    ],
+    [
+      28,
+      29
+    ],
+    [
+      29,
+      30
+    ],
+    [
+      31,
+      32
+    ],
+    [
+      31,
+      35
+    ],
+    [
+      31,
+      36
+    ],
+    [
+      32,
+      33
+    ],
+    [
+      32,
+      35
+    ],
+    [
+      33,
+      34
+    ],
+    [
+      33,
+      42
+    ],
+    [
+      34,
+      35
+    ],
+    [
+      35,
+      36
+    ],
+    [
+      37,
+      38
+    ],
+    [
+      37,
+      40
+    ],
+    [
+      37,
+      42
+    ],
+    [
+      38,
+      39
+    ],
+    [
+      39,
+      40
+    ],
+    [
+      40,
+      41
+    ],
+    [
+      41,
+      42
+    ]
+  ]
+}
